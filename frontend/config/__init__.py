@@ -1,0 +1,1 @@
+from frontend.config.main import CONF
